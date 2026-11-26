@@ -1,0 +1,437 @@
+{
+    "settings": {
+        "phone": "+20 19030",
+        "whatsapp": "201094942833",
+        "email": "marketing@arevadevelopment.com",
+        "facebook": "https://www.facebook.com/AREVADEVELOPMENT",
+        "instagram": "https://www.instagram.com/areva.development/",
+        "linkedin": "#",
+        "youtube": "https://www.youtube.com/@ArevaDevelopment/",
+        "map_embed_url": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3452.0!2d31.34!3d30.1!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzDCsDA2JzAwLjAiTiAzMcKwMjAnMjQuMCJF!5e0!3m2!1sen!2seg!4v1",
+        "office_1_title": {
+            "en": "Sheraton",
+            "ar": "شيراتون"
+        },
+        "office_1_address": {
+            "en": "Sheraton Heliopolis, Building 10, Al Moltaqa Al Araby st.",
+            "ar": "10 شارع الملتقى العربي - شيراتون - مصر الجديدة - القاهرة"
+        },
+        "office_2_title": {
+            "en": "New Cairo",
+            "ar": "القاهرة الجديدة"
+        },
+        "office_2_address": {
+            "en": "Plot no 158, 90th North, New Cairo, Egypt",
+            "ar": "القطعة رقم 158، شارع التسعين الشمالي، القاهرة الجديدة"
+        },
+        "footer_cta": {
+            "en": "FIND YOUR DREAM HOME",
+            "ar": "اعثر على منزل أحلامك"
+        },
+        "copyright": {
+            "en": "© 2025 Areva Development | All Rights Reserved",
+            "ar": "© 2025 أريفا للتنمية العقارية | جميع الحقوق محفوظة"
+        },
+        "preloader_text": {
+            "en": "Areva",
+            "ar": "أريفا"
+        },
+        "logo": "local:public/assets/img/logo/logo-white.webp"
+    },
+    "home": {
+        "hero_headline": {
+            "en": "The Power Of Business <b class=\"text-1\">Is Just</b> <b class=\"text-2\">one step away</b>",
+            "ar": "قوة الأعمال <b class=\"text-1\">على بُعد</b> <b class=\"text-2\">خطوة واحدة</b>"
+        },
+        "hero_subtext": {
+            "en": "GLARE New Cairo",
+            "ar": "جلير القاهرة الجديدة"
+        },
+        "hero_body": {
+            "en": "We care about the environment and use only natural products. AREVA Development Group has 37 years of experience.",
+            "ar": "أهلاً بكم. خبرة أكثر من 40 عاماً في السوق المصري."
+        },
+        "marquee_text": {
+            "en": "PREMIUM PROPERTIES",
+            "ar": "عقارات فاخرة"
+        },
+        "story_label": {
+            "en": "Chairman Message",
+            "ar": "كلمة رئيس مجلس الإدارة"
+        },
+        "story_title": {
+            "en": "Building Communities for Generations",
+            "ar": "نبني مجتمعات للأجيال"
+        },
+        "story_person_name": {
+            "en": "Amr Yassin",
+            "ar": "عمرو ياسين"
+        },
+        "story_person_title": {
+            "en": "Chairman, Founder & CEO",
+            "ar": "رئيس مجلس الإدارة والمؤسس والرئيس التنفيذي"
+        },
+        "story_body": {
+            "en": "<p>Our experience has provided us with valuable insights and deep understanding of the market, meanwhile we focus on delivering high-quality and distinguished projects. We are driven by passion to create spaces that enhance the lives of individuals and communities.</p>",
+            "ar": "<p>خبرتنا في السوق منحتنا رؤى قيمة وفهما عميقاً بينما نركز على تقديم مشاريع متميزة وعالية الجودة. نحن ممتلئون بالشغف لخلق مساحات تعزز حياة الأفراد والمجتمعات.</p>"
+        },
+        "story_button_label": {
+            "en": "Contact",
+            "ar": "تواصل معنا"
+        },
+        "values_years": "40",
+        "values_heading": {
+            "en": "Years of Excellence",
+            "ar": "عامًا من التميز"
+        },
+        "values_subtitle": {
+            "en": "Areva Development Group has over 40 years of extensive experience in the Egyptian market across real estate, education, agriculture, and information technology.",
+            "ar": "تتمتع مجموعة أريفا للتطوير بخبرة تمتد لأكثر من 40 عاماً في السوق المصري عبر العقارات والتعليم والزراعة وتكنولوجيا المعلومات."
+        },
+        "featured_subtitle": {
+            "en": "our featured properties",
+            "ar": "مشاريعنا المميزة"
+        },
+        "featured_title": {
+            "en": "Work",
+            "ar": "أعمالنا"
+        },
+        "awards_subtitle": {
+            "en": "Achievements",
+            "ar": "الإنجازات"
+        },
+        "awards_title": {
+            "en": "A Legacy Of Leading Achievements",
+            "ar": "إرث من الإنجازات الرائدة"
+        },
+        "video_title": {
+            "en": "Reels",
+            "ar": "فيديو"
+        },
+        "video_url": "https://www.youtube.com/watch?v=outpdhaPn-o",
+        "insights_label": {
+            "en": "Insights",
+            "ar": "إعلام"
+        },
+        "insights_title": {
+            "en": "OUR LATEST NEWS",
+            "ar": "اَخر الأخبار"
+        },
+        "consult_eyebrow": {
+            "en": "Start a conversation",
+            "ar": "ابدأ محادثة"
+        },
+        "consult_label": {
+            "en": "Property Consultation",
+            "ar": "استشارة عقارية"
+        },
+        "consult_title": {
+            "en": "Talk to our team",
+            "ar": "تحدث إلى فريقنا"
+        },
+        "consult_body": {
+            "en": "Share your requirements and we will get back to you shortly.",
+            "ar": "شاركنا متطلباتك وسنعود إليك قريبًا."
+        },
+        "hero_image": "local:public/assets/img/project/slide1.webp",
+        "story_image": "local:public/assets/img/project/about.webp",
+        "awards_image": "local:public/assets/img/project/award.webp",
+        "video_image": "local:public/assets/img/project/slidevideo.webp"
+    },
+    "about": {
+        "page_title": {
+            "en": "About Us",
+            "ar": "عن الشركة"
+        },
+        "story_label": {
+            "en": "ABOUT US",
+            "ar": "عن الشركة"
+        },
+        "story_title": {
+            "en": "Building Communities for Generations",
+            "ar": "نبني مجتمعات للأجيال"
+        },
+        "story_person_name": {
+            "en": "Amr Yassin",
+            "ar": "عمرو ياسين"
+        },
+        "story_person_title": {
+            "en": "Chairman, Founder & CEO",
+            "ar": "رئيس مجلس الإدارة والمؤسس والرئيس التنفيذي"
+        },
+        "story_body": {
+            "en": "<p>AREVA Development has been founded by a prominent investment group which has been excelling in the Egyptian market for more than 40 years.</p><p>Our main purpose is to create exceptional residential, office & medical spaces that empower businesses and individuals to thrive while delivering innovative designs, sustainable practices, and a commitment to quality.</p><p>We focus on creating spaces that encourage teamwork, spark creativity, establish a feeling of belonging, and to contribute positively to the environment.</p>",
+            "ar": "<p>تم تأسيس شركة أريفا للتطوير العقاري بواسطة مجموعة استثمارية رائدة تتمتع بخبرة تزيد عن 40 عامًا في السوق المصري.</p><p>هدفنا الرئيسي هو إنشاء مساحات سكنية، إدارية، وطبية استثنائية تمكّن الشركات والأفراد من النجاح، مع تقديم تصميمات مبتكرة، وممارسات مستدامة، والتزام بالجودة.</p><p>نركز على إنشاء بيئات تُشجع على العمل الجماعي، وتُحفز الإبداع، وتُعزز الشعور بالانتماء، مع الإسهام بشكل إيجابي في الحفاظ على البيئة.</p>"
+        },
+        "mission_tag": {
+            "en": "Mission",
+            "ar": "المهمة"
+        },
+        "mission_title": {
+            "en": "Our Mission",
+            "ar": "مهمتنا"
+        },
+        "mission_body": {
+            "en": "To create exceptional residential, office & medical spaces that empower businesses and individuals to thrive.",
+            "ar": "إنشاء مساحات سكنية وإدارية وطبية استثنائية تمكّن الشركات والأفراد من النجاح."
+        },
+        "vision_tag": {
+            "en": "Vision",
+            "ar": "الرؤية"
+        },
+        "vision_title": {
+            "en": "Our Vision",
+            "ar": "رؤيتنا"
+        },
+        "vision_body": {
+            "en": "To be Egypt’s trusted developer for lasting communities grounded in professionalism, integrity, and innovation.",
+            "ar": "أن نكون المطور الموثوق للمجتمعات المستدامة في مصر استنادًا إلى الاحترافية والنزاهة والابتكار."
+        },
+        "values_years": "40",
+        "values_heading": {
+            "en": "Years of Excellence",
+            "ar": "عامًا من التميز"
+        },
+        "values_subtitle": {
+            "en": "OUR CORE VALUES: professionalism, integrity, honesty and fairness, diversity, innovation, teamwork, continuous learning.",
+            "ar": "قيمنا الأساسية: الاحترافية والنزاهة والشفافية والعدالة والتنوع والابتكار وروح الفريق والتطور المستمر."
+        },
+        "awards_subtitle": {
+            "en": "Achievements",
+            "ar": "الإنجازات"
+        },
+        "awards_title": {
+            "en": "A Legacy Of Leading Achievements",
+            "ar": "إرث من الإنجازات الرائدة"
+        },
+        "story_image": "local:public/assets/img/project/about.webp",
+        "awards_image": "local:public/assets/img/project/award.webp",
+        "mission_image": "local:public/assets/img/project/p3.webp",
+        "vision_image": "local:public/assets/img/project/p5.webp"
+    },
+    "career": {
+        "page_title": {
+            "en": "Careers",
+            "ar": "وظائف"
+        },
+        "intro_title": {
+            "en": "Join our community",
+            "ar": "انضم إلى مجتمعنا"
+        },
+        "intro_body": {
+            "en": "<p>Inspiring Environment</p><p>AREVA Development meets the basic requirements for work performance that help stabilize work conditions. Also committed to public health and safety standards.</p><p>Areva works to build an organizational structure and effective planning to improve the efficiency and effectiveness of human resources.</p>",
+            "ar": "<p>بيئة ملهمة</p><p>توفر أريفا للتطوير بيئة عمل مستقرة وتلتزم بمعايير الصحة والسلامة العامة، وتعمل على بناء هيكل تنظيمي فعال لتنمية الموارد البشرية.</p>"
+        },
+        "form_title": {
+            "en": "Join our team",
+            "ar": "انضم إلى فريقنا"
+        }
+    },
+    "contact": {
+        "page_title": {
+            "en": "Contact Us",
+            "ar": "تواصل معنا"
+        },
+        "faq_title": {
+            "en": "Frequently Asked Questions",
+            "ar": "الأسئلة الشائعة"
+        },
+        "form_title": {
+            "en": "Send us a message",
+            "ar": "أرسل لنا رسالة"
+        },
+        "form_body": {
+            "en": "Support Center Hotline: +20 19030. Our team will respond as soon as possible.",
+            "ar": "مركز الدعم الخط الساخن: 19030. سيرد فريقنا في أقرب وقت ممكن."
+        }
+    },
+    "error": {
+        "title": {
+            "en": "404",
+            "ar": "404"
+        },
+        "message": {
+            "en": "The page you are looking for could not be found.",
+            "ar": "الصفحة التي تبحث عنها غير موجودة."
+        },
+        "home_button": {
+            "en": "Back Home",
+            "ar": "العودة للرئيسية"
+        },
+        "contact_button": {
+            "en": "Contact Us",
+            "ar": "تواصل معنا"
+        }
+    },
+    "stats": [
+        {
+            "value": "40",
+            "label": {
+                "en": "Schools",
+                "ar": "مدارس"
+            }
+        },
+        {
+            "value": "32",
+            "label": {
+                "en": "Real Estate",
+                "ar": "عقارات"
+            }
+        },
+        {
+            "value": "28",
+            "label": {
+                "en": "Hotels & Resorts",
+                "ar": "فنادق ومنتجعات"
+            }
+        },
+        {
+            "value": "20",
+            "label": {
+                "en": "Mega Farms",
+                "ar": "مزارع كبرى"
+            }
+        }
+    ],
+    "awards": [
+        {
+            "year": "1986",
+            "description": {
+                "en": "EDUCATION: Schools since 1986",
+                "ar": "التعليم: مدارس منذ 1986"
+            }
+        },
+        {
+            "year": "1996",
+            "description": {
+                "en": "REAL ESTATE: Resorts & Hotels since 1996",
+                "ar": "العقارات: منتجعات وفنادق منذ 1996"
+            }
+        },
+        {
+            "year": "2000",
+            "description": {
+                "en": "INFORMATION TECHNOLOGY: since 2000",
+                "ar": "تكنولوجيا المعلومات: منذ 2000"
+            }
+        },
+        {
+            "year": "2004",
+            "description": {
+                "en": "AGRICULTURE: Mega Farms since 2004",
+                "ar": "الزراعة: مزارع منذ 2004"
+            }
+        }
+    ],
+    "faqs": [
+        {
+            "question": {
+                "en": "How can I book a unit?",
+                "ar": "كيف أحجز وحدة؟"
+            },
+            "answer": {
+                "en": "Contact our sales team via the consultation form, hotline 19030, or WhatsApp.",
+                "ar": "تواصل مع فريق المبيعات عبر نموذج الاستشارة أو الخط الساخن 19030 أو واتساب."
+            },
+            "placement": "contact"
+        },
+        {
+            "question": {
+                "en": "Where are your offices?",
+                "ar": "أين مكاتبكم؟"
+            },
+            "answer": {
+                "en": "Head Office: Sheraton Heliopolis, Building 10, Al Moltaqa Al Araby st. Sales Office: Plot no 158, 90th North, New Cairo.",
+                "ar": "الفرع الرئيسي: شيراتون مصر الجديدة. مكتب المبيعات: القطعة 158 التسعين الشمالي، القاهرة الجديدة."
+            },
+            "placement": "contact"
+        },
+        {
+            "question": {
+                "en": "Do you offer payment plans?",
+                "ar": "هل تقدمون أنظمة سداد؟"
+            },
+            "answer": {
+                "en": "Yes. Flexible plans are available, with down payments starting from 10% and installments up to 8 years on selected units.",
+                "ar": "نعم. تتوفر أنظمة مرنة بمقدم يبدأ من 10% وأقساط حتى 8 سنوات على وحدات مختارة."
+            },
+            "placement": "contact"
+        },
+        {
+            "placement": "project",
+            "question": {
+                "en": "What unit types are available in this project?",
+                "ar": "ما أنواع الوحدات المتاحة في هذا المشروع؟"
+            },
+            "answer": {
+                "en": "Depending on the project, units may include administrative offices, medical clinics, and retail shops with flexible areas and finishes.",
+                "ar": "حسب المشروع، قد تشمل الوحدات مكاتب إدارية وعيادات طبية ومحلات تجارية بمساحات وتشطيبات مرنة."
+            }
+        },
+        {
+            "placement": "project",
+            "question": {
+                "en": "Can I schedule a site visit?",
+                "ar": "هل يمكنني تحديد موعد لمعاينة المشروع؟"
+            },
+            "answer": {
+                "en": "Yes. Use the consultation form on this page or call 19030 / WhatsApp and our sales team will arrange a visit.",
+                "ar": "نعم. استخدم نموذج الاستشارة في هذه الصفحة أو اتصل على 19030 / واتساب وسيتولى فريق المبيعات ترتيب المعاينة."
+            }
+        },
+        {
+            "placement": "project",
+            "question": {
+                "en": "What payment plans are available?",
+                "ar": "ما أنظمة السداد المتاحة؟"
+            },
+            "answer": {
+                "en": "Flexible plans are available on selected units, with down payments starting from 10% and installments up to 8 years.",
+                "ar": "تتوفر أنظمة مرنة على وحدات مختارة، بمقدم يبدأ من 10% وأقساط حتى 8 سنوات."
+            }
+        },
+        {
+            "placement": "project",
+            "question": {
+                "en": "Are the units fully finished?",
+                "ar": "هل الوحدات كاملة التشطيب؟"
+            },
+            "answer": {
+                "en": "Many units are delivered fully finished with air conditioning. Ask our team for the exact finishing package of the unit you choose.",
+                "ar": "العديد من الوحدات تُسلَّم كاملة التشطيب بالتكييفات. اسأل فريقنا عن باقة التشطيب الدقيقة للوحدة التي تختارها."
+            }
+        }
+    ],
+    "jobs": [
+        {
+            "title": {
+                "en": "Sales Director",
+                "ar": "مدير مبيعات"
+            },
+            "department": {
+                "en": "Sales",
+                "ar": "المبيعات"
+            }
+        },
+        {
+            "title": {
+                "en": "Sales Manager",
+                "ar": "مدير مبيعات"
+            },
+            "department": {
+                "en": "Sales",
+                "ar": "المبيعات"
+            }
+        },
+        {
+            "title": {
+                "en": "Senior Property Consultant",
+                "ar": "مستشار عقاري أول"
+            },
+            "department": {
+                "en": "Sales",
+                "ar": "المبيعات"
+            }
+        }
+    ]
+}
