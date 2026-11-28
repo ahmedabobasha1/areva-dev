@@ -435,104 +435,116 @@
                 <div class="footer-link-area">
                   <div class="link-item">
                     <h3 class="widget-title">{{ __('Quick Links') }}</h3>
-                    <ul class="menu-item">
-                      <li><a href="{{ route('home', app()->getLocale()) }}">{{ __('Home') }}</a></li>
-                      <li><a href="{{ route('about', app()->getLocale()) }}">{{ __('About Us') }}</a></li>
-                      <li><a href="{{ route('projects.index', app()->getLocale()) }}">{{ __('Projects') }}</a></li>
-                      <li><a href="{{ route('media.index', app()->getLocale()) }}">{{ __('Media') }}</a></li>
-                      <li><a href="{{ route('contact', app()->getLocale()) }}">{{ __('Contact Us') }}</a></li>
-                    </ul>
+                    <div class="link-item-collapse">
+                      <div class="link-item-collapse-inner">
+                        <ul class="menu-item">
+                          <li><a href="{{ route('home', app()->getLocale()) }}">{{ __('Home') }}</a></li>
+                          <li><a href="{{ route('about', app()->getLocale()) }}">{{ __('About Us') }}</a></li>
+                          <li><a href="{{ route('projects.index', app()->getLocale()) }}">{{ __('Projects') }}</a></li>
+                          <li><a href="{{ route('media.index', app()->getLocale()) }}">{{ __('Media') }}</a></li>
+                          <li><a href="{{ route('contact', app()->getLocale()) }}">{{ __('Contact Us') }}</a></li>
+                        </ul>
+                      </div>
+                    </div>
                   </div>
 
                   <div class="link-item">
                     <h3 class="widget-title">{{ __('Contact Us') }}</h3>
-                    <ul class="menu-item">
-                      <li>
-                        <a href="tel:{{ preg_replace('/\s+/', '', $siteSettings->phone ?? '') }}">
-                          <svg
-                            fill="#B18C61"
-                            width="18"
-                            height="18"
-                            viewBox="-12.26 0 55.078 55.078"
-                            xmlns="http://www.w3.org/2000/svg"
-                            aria-hidden="true"
-                          >
-                            <path
-                              d="M210.354,661.926H184.746a2.475,2.475,0,0,0-2.472,2.472v50.136a2.478,2.478,0,0,0,2.472,2.47h25.61a2.476,2.476,0,0,0,2.469-2.472V664.4A2.472,2.472,0,0,0,210.354,661.926Zm-10.079,49.081a2.723,2.723,0,1,1-2.726-2.716A2.737,2.737,0,0,1,200.275,711.007Zm9.8-4.989H185.032V667.191h25.037Z"
-                              transform="translate(-182.274 -661.926)"
-                            ></path>
-                          </svg>
-                          {{ $siteSettings->phone }}
-                        </a>
-                      </li>
-                      <li>
-                        <a href="mailto:{{ $siteSettings->email }}">
-                          <svg
-                            width="18"
-                            height="18"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            xmlns="http://www.w3.org/2000/svg"
-                            aria-hidden="true"
-                          >
-                            <path
-                              d="M3 8L8.44992 11.6333C9.73295 12.4886 10.3745 12.9163 11.0678 13.0825C11.6806 13.2293 12.3194 13.2293 12.9322 13.0825C13.6255 12.9163 14.2671 12.4886 15.5501 11.6333L21 8M6.2 19H17.8C18.9201 19 19.4802 19 19.908 18.782C20.2843 18.5903 20.5903 18.2843 20.782 17.908C21 17.4802 21 16.9201 21 15.8V8.2C21 7.0799 21 6.51984 20.782 6.09202C20.5903 5.71569 20.2843 5.40973 19.908 5.21799C19.4802 5 18.9201 5 17.8 5H6.2C5.0799 5 4.51984 5 4.09202 5.21799C3.71569 5.40973 3.40973 5.71569 3.21799 6.09202C3 6.51984 3 7.07989 3 8.2V15.8C3 16.9201 3 17.4802 3.21799 17.908C3.40973 18.2843 3.71569 18.5903 4.09202 18.782C4.51984 19 5.07989 19 6.2 19Z"
-                              stroke="#B18C61"
-                              stroke-width="2"
-                              stroke-linecap="round"
-                              stroke-linejoin="round"
-                            ></path>
-                          </svg>
-                          {{ $siteSettings->email }}
-                        </a>
-                      </li>
-                    </ul>
+                    <div class="link-item-collapse">
+                      <div class="link-item-collapse-inner">
+                        <ul class="menu-item">
+                          <li>
+                            <a href="tel:{{ preg_replace('/\s+/', '', $siteSettings->phone ?? '') }}">
+                              <svg
+                                fill="#B18C61"
+                                width="18"
+                                height="18"
+                                viewBox="-12.26 0 55.078 55.078"
+                                xmlns="http://www.w3.org/2000/svg"
+                                aria-hidden="true"
+                              >
+                                <path
+                                  d="M210.354,661.926H184.746a2.475,2.475,0,0,0-2.472,2.472v50.136a2.478,2.478,0,0,0,2.472,2.47h25.61a2.476,2.476,0,0,0,2.469-2.472V664.4A2.472,2.472,0,0,0,210.354,661.926Zm-10.079,49.081a2.723,2.723,0,1,1-2.726-2.716A2.737,2.737,0,0,1,200.275,711.007Zm9.8-4.989H185.032V667.191h25.037Z"
+                                  transform="translate(-182.274 -661.926)"
+                                ></path>
+                              </svg>
+                              {{ $siteSettings->phone }}
+                            </a>
+                          </li>
+                          <li>
+                            <a href="mailto:{{ $siteSettings->email }}">
+                              <svg
+                                width="18"
+                                height="18"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                xmlns="http://www.w3.org/2000/svg"
+                                aria-hidden="true"
+                              >
+                                <path
+                                  d="M3 8L8.44992 11.6333C9.73295 12.4886 10.3745 12.9163 11.0678 13.0825C11.6806 13.2293 12.3194 13.2293 12.9322 13.0825C13.6255 12.9163 14.2671 12.4886 15.5501 11.6333L21 8M6.2 19H17.8C18.9201 19 19.4802 19 19.908 18.782C20.2843 18.5903 20.5903 18.2843 20.782 17.908C21 17.4802 21 16.9201 21 15.8V8.2C21 7.0799 21 6.51984 20.782 6.09202C20.5903 5.71569 20.2843 5.40973 19.908 5.21799C19.4802 5 18.9201 5 17.8 5H6.2C5.0799 5 4.51984 5 4.09202 5.21799C3.71569 5.40973 3.40973 5.71569 3.21799 6.09202C3 6.51984 3 7.07989 3 8.2V15.8C3 16.9201 3 17.4802 3.21799 17.908C3.40973 18.2843 3.71569 18.5903 4.09202 18.782C4.51984 19 5.07989 19 6.2 19Z"
+                                  stroke="#B18C61"
+                                  stroke-width="2"
+                                  stroke-linecap="round"
+                                  stroke-linejoin="round"
+                                ></path>
+                              </svg>
+                              {{ $siteSettings->email }}
+                            </a>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
                   </div>
 
                   <div class="link-item location-text">
                     <h3 class="widget-title">{{ __('Location') }}</h3>
-                    <p>
-                      <strong>
-                        <svg
-                          width="18"
-                          height="18"
-                          viewBox="0 0 16 16"
-                          fill="none"
-                          xmlns="http://www.w3.org/2000/svg"
-                          aria-hidden="true"
-                        >
-                          <path
-                            fill-rule="evenodd"
-                            clip-rule="evenodd"
-                            d="M3.37892 10.2236L8 16L12.6211 10.2236C13.5137 9.10788 14 7.72154 14 6.29266V6C14 2.68629 11.3137 0 8 0C4.68629 0 2 2.68629 2 6V6.29266C2 7.72154 2.4863 9.10788 3.37892 10.2236ZM8 8C9.10457 8 10 7.10457 10 6C10 4.89543 9.10457 4 8 4C6.89543 4 6 4.89543 6 6C6 7.10457 6.89543 8 8 8Z"
-                            fill="#B18C61"
-                          ></path>
-                        </svg>
-                        {{ $siteSettings->office_1_title }}:
-                      </strong>
-                      {{ $siteSettings->office_1_address }}
-                    </p>
-                    <p>
-                      <strong>
-                        <svg
-                          width="18"
-                          height="18"
-                          viewBox="0 0 16 16"
-                          fill="none"
-                          xmlns="http://www.w3.org/2000/svg"
-                          aria-hidden="true"
-                        >
-                          <path
-                            fill-rule="evenodd"
-                            clip-rule="evenodd"
-                            d="M3.37892 10.2236L8 16L12.6211 10.2236C13.5137 9.10788 14 7.72154 14 6.29266V6C14 2.68629 11.3137 0 8 0C4.68629 0 2 2.68629 2 6V6.29266C2 7.72154 2.4863 9.10788 3.37892 10.2236ZM8 8C9.10457 8 10 7.10457 10 6C10 4.89543 9.10457 4 8 4C6.89543 4 6 4.89543 6 6C6 7.10457 6.89543 8 8 8Z"
-                            fill="#B18C61"
-                          ></path>
-                        </svg>
-                        {{ $siteSettings->office_2_title }}:
-                      </strong>
-                      {{ $siteSettings->office_2_address }}
-                    </p>
+                    <div class="link-item-collapse">
+                      <div class="link-item-collapse-inner">
+                        <p>
+                          <strong>
+                            <svg
+                              width="18"
+                              height="18"
+                              viewBox="0 0 16 16"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                              aria-hidden="true"
+                            >
+                              <path
+                                fill-rule="evenodd"
+                                clip-rule="evenodd"
+                                d="M3.37892 10.2236L8 16L12.6211 10.2236C13.5137 9.10788 14 7.72154 14 6.29266V6C14 2.68629 11.3137 0 8 0C4.68629 0 2 2.68629 2 6V6.29266C2 7.72154 2.4863 9.10788 3.37892 10.2236ZM8 8C9.10457 8 10 7.10457 10 6C10 4.89543 9.10457 4 8 4C6.89543 4 6 4.89543 6 6C6 7.10457 6.89543 8 8 8Z"
+                                fill="#B18C61"
+                              ></path>
+                            </svg>
+                            {{ $siteSettings->office_1_title }}:
+                          </strong>
+                          {{ $siteSettings->office_1_address }}
+                        </p>
+                        <p>
+                          <strong>
+                            <svg
+                              width="18"
+                              height="18"
+                              viewBox="0 0 16 16"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                              aria-hidden="true"
+                            >
+                              <path
+                                fill-rule="evenodd"
+                                clip-rule="evenodd"
+                                d="M3.37892 10.2236L8 16L12.6211 10.2236C13.5137 9.10788 14 7.72154 14 6.29266V6C14 2.68629 11.3137 0 8 0C4.68629 0 2 2.68629 2 6V6.29266C2 7.72154 2.4863 9.10788 3.37892 10.2236ZM8 8C9.10457 8 10 7.10457 10 6C10 4.89543 9.10457 4 8 4C6.89543 4 6 4.89543 6 6C6 7.10457 6.89543 8 8 8Z"
+                                fill="#B18C61"
+                              ></path>
+                            </svg>
+                            {{ $siteSettings->office_2_title }}:
+                          </strong>
+                          {{ $siteSettings->office_2_address }}
+                        </p>
+                      </div>
+                    </div>
                   </div>
                 </div>
               </div>

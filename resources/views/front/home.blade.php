@@ -2,10 +2,50 @@
 
 @section('content')
 <!-- Hero Section Start -->
-        <section
-          class="hero-section-2 nm-hero-1-area hero-section1 hero-2 fix bg-cover"
-          style="background-image: url('{{ $page->getFirstMediaUrl('hero') ?: asset('assets/img/project/p1.webp') }}')"
-        >
+        @php
+          $heroImageExtensions = ['webp', 'jpg', 'jpeg', 'png', 'avif'];
+          $heroVideoExtensions = ['mp4', 'webm', 'mov', 'm4v'];
+          $heroStaticImage = collect(glob(public_path('images/*.{'.implode(',', $heroImageExtensions).'}'), GLOB_BRACE) ?: [])->first();
+          $heroStaticVideo = collect(glob(public_path('images/*.{'.implode(',', $heroVideoExtensions).'}'), GLOB_BRACE) ?: [])->first();
+
+          $heroSlideImage = $heroStaticImage
+            ? asset('images/'.basename($heroStaticImage))
+            : ($page->getFirstMediaUrl('hero') ?: asset('assets/img/project/p1.webp'));
+
+          $heroSlideVideo = $heroStaticVideo
+            ? asset('images/'.basename($heroStaticVideo))
+            : asset('images/hero.mp4');
+
+          $heroSlideVideoMime = $heroStaticVideo && str_ends_with(strtolower($heroStaticVideo), '.webm')
+            ? 'video/webm'
+            : 'video/mp4';
+        @endphp
+        <section class="hero-section-2 nm-hero-1-area hero-section1 hero-2 hero-swiper-section fix">
+          <div class="swiper hero-bg-swiper" aria-hidden="true">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <img
+                  class="hero-slide-media"
+                  src="{{ $heroSlideImage }}"
+                  alt="{{ strip_tags((string) ($page->hero_headline ?: config('app.name'))) }}"
+                />
+              </div>
+              <div class="swiper-slide">
+                <video
+                  class="hero-slide-media"
+                  autoplay
+                  muted
+                  loop
+                  playsinline
+                  preload="metadata"
+                  poster="{{ $heroSlideImage }}"
+                >
+                  <source src="{{ $heroSlideVideo }}" type="{{ $heroSlideVideoMime }}" />
+                </video>
+              </div>
+            </div>
+          </div>
+          <div class="hero-swiper-overlay" aria-hidden="true"></div>
           <div class="container">
             <div class="row g-4 align-items-center">
               <div class="col-xl-10">
@@ -21,6 +61,7 @@
               </div>
             </div>
           </div>
+          <div class="hero-swiper-pagination"></div>
         </section>
 
         <!-- Marquee Section Start -->

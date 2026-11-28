@@ -131,6 +131,43 @@
     }
 
     /* ================================
+       Hero Background Swiper Js Start
+    ================================ */
+
+    if ($(".hero-bg-swiper").length > 0 && typeof Swiper !== "undefined") {
+      const syncHeroSlideVideos = (swiper) => {
+        swiper.slides.forEach((slide, idx) => {
+          const video = slide.querySelector("video");
+          if (!video) return;
+          if (idx === swiper.activeIndex) {
+            video.play().catch(() => {});
+          } else {
+            video.pause();
+          }
+        });
+      };
+
+      new Swiper(".hero-bg-swiper", {
+        slidesPerView: 1,
+        spaceBetween: 0,
+        loop: false,
+        speed: 1000,
+        autoplay: {
+          delay: 5000,
+          disableOnInteraction: false,
+        },
+        pagination: {
+          el: ".hero-swiper-pagination",
+          clickable: true,
+        },
+        on: {
+          init: syncHeroSlideVideos,
+          slideChangeTransitionEnd: syncHeroSlideVideos,
+        },
+      });
+    }
+
+    /* ================================
       Project Slider Js Start
     ================================ */
 
@@ -163,6 +200,73 @@
           },
         },
       });
+    }
+
+    /* ================================
+       Footer Link-Item Collapse (<= 767px)
+    ================================ */
+
+    const $footerLinkArea = $(".footer-link-area");
+    if ($footerLinkArea.length) {
+      const mobileFooterMq = window.matchMedia("(max-width: 767px)");
+
+      const syncFooterCollapseAttrs = () => {
+        const isMobile = mobileFooterMq.matches;
+        $footerLinkArea.find(".link-item").each(function () {
+          const $item = $(this);
+          const $title = $item.children(".widget-title");
+          if (isMobile) {
+            $title
+              .attr("role", "button")
+              .attr("tabindex", "0")
+              .attr("aria-expanded", $item.hasClass("is-open") ? "true" : "false");
+          } else {
+            $item.removeClass("is-open");
+            $title
+              .removeAttr("role")
+              .removeAttr("tabindex")
+              .removeAttr("aria-expanded");
+          }
+        });
+      };
+
+      const toggleFooterItem = ($title) => {
+        if (!mobileFooterMq.matches) return;
+        const $item = $title.closest(".link-item");
+        const willOpen = !$item.hasClass("is-open");
+
+        $footerLinkArea
+          .find(".link-item.is-open")
+          .not($item)
+          .removeClass("is-open")
+          .children(".widget-title")
+          .attr("aria-expanded", "false");
+
+        $item.toggleClass("is-open", willOpen);
+        $title.attr("aria-expanded", willOpen ? "true" : "false");
+
+        if (window.ScrollTrigger) {
+          setTimeout(() => ScrollTrigger.refresh(), 320);
+        }
+      };
+
+      $footerLinkArea.on("click", ".link-item > .widget-title", function () {
+        toggleFooterItem($(this));
+      });
+
+      $footerLinkArea.on("keydown", ".link-item > .widget-title", function (e) {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          toggleFooterItem($(this));
+        }
+      });
+
+      if (mobileFooterMq.addEventListener) {
+        mobileFooterMq.addEventListener("change", syncFooterCollapseAttrs);
+      } else {
+        mobileFooterMq.addListener(syncFooterCollapseAttrs);
+      }
+      syncFooterCollapseAttrs();
     }
 
     /* ================================
