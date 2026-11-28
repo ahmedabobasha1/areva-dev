@@ -387,14 +387,14 @@
         </section>
 
         <!-- Consultation Section Start -->
-        <section class="consult-section section-padding fix">
+        <section class="consult-section contact-studio section-padding fix">
           <div class="container">
-            <p class="consult-eyebrow wow fadeInUp" data-wow-delay=".1s">
+            <p class="consult-eyebrow contact-studio-eyebrow wow fadeInUp" data-wow-delay=".1s">
               {{ $page->consult_eyebrow }}
               <a href="{{ route('contact', app()->getLocale()) }}">{{ __('Let’s talk') }}</a>
             </p>
 
-            <div class="consult-panel wow fadeInUp" data-wow-delay=".2s">
+            <div class="consult-panel contact-studio-panel wow fadeInUp" data-wow-delay=".2s">
               <div class="consult-panel-tab" aria-hidden="true"></div>
               <div class="consult-panel-inner">
                 <div class="consult-panel-head">
@@ -407,7 +407,7 @@
                   </p>
                 </div>
 
-                <form action="{{ route('leads.store', app()->getLocale()) }}" method="POST" class="consult-form">
+                <form action="{{ route('leads.store', app()->getLocale()) }}" method="POST" class="consult-form contact-studio-form">
                   @csrf
                   <input type="hidden" name="source" value="home" />
                   <div class="consult-row">
@@ -454,7 +454,7 @@
                         placeholder="{{ __('Tell Us About Your Property Requirements') }}"
                       >{{ old('message') }}</textarea>
                     </div>
-                    <button type="submit" class="consult-submit">
+                    <button type="submit" class="consult-submit contact-studio-submit">
                       {{ __('Request Consultation') }}
                       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                         <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
