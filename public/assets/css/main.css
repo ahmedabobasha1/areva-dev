@@ -7614,7 +7614,8 @@ h5.preloader-text::after {
     will-change: clip-path;
 }
 
-.video-image1 img {
+.video-image1 img,
+.video-image1 video {
     position: absolute;
     inset: 0;
     width: 100%;

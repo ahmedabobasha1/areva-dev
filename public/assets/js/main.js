@@ -147,6 +147,28 @@
         });
       };
 
+      const holdHeroSwiperOnVideo = (swiper) => {
+        const slide = swiper.slides[swiper.activeIndex];
+        const videoActive = Boolean(slide && slide.querySelector("video"));
+
+        if (!videoActive) {
+          return;
+        }
+
+        if (swiper.autoplay) {
+          swiper.autoplay.stop();
+        }
+
+        swiper.allowTouchMove = false;
+        swiper.allowSlideNext = false;
+        swiper.allowSlidePrev = false;
+      };
+
+      const onHeroSlideChange = (swiper) => {
+        syncHeroSlideVideos(swiper);
+        holdHeroSwiperOnVideo(swiper);
+      };
+
       new Swiper(".hero-bg-swiper", {
         slidesPerView: 1,
         spaceBetween: 0,
@@ -155,14 +177,16 @@
         autoplay: {
           delay: 5000,
           disableOnInteraction: false,
+          stopOnLastSlide: true,
         },
         pagination: {
           el: ".hero-swiper-pagination",
           clickable: true,
         },
         on: {
-          init: syncHeroSlideVideos,
-          slideChangeTransitionEnd: syncHeroSlideVideos,
+          init: onHeroSlideChange,
+          slideChange: holdHeroSwiperOnVideo,
+          slideChangeTransitionEnd: onHeroSlideChange,
         },
       });
     }
@@ -963,6 +987,28 @@
     ================================ */
 (function () {
   if (!document.querySelector(".video-image1")) return;
+
+  const reelsVideo = document.querySelector(".video-image1 video");
+  const reelsSection = document.querySelector(".video-banner-section");
+
+  if (reelsVideo && reelsSection && "IntersectionObserver" in window) {
+    const reelsObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            reelsVideo.play().catch(() => {});
+            return;
+          }
+
+          reelsVideo.pause();
+        });
+      },
+      { threshold: 0.35 },
+    );
+
+    reelsObserver.observe(reelsSection);
+  }
+
   gsap.registerPlugin(ScrollTrigger);
   gsap.fromTo(
     ".video-image1",
