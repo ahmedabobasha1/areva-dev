@@ -2,16 +2,16 @@
 
 @section('content')
 <!-- Project Inner Page Section Start -->
-        <section class="project-inner-page-section section-padding">
+        <section class="project-inner-page-section project-showcase section-padding">
           <div class="container">
             <div class="project-inner-page-wrapper">
-              <h1>{{ __('Projects') }}</h1>
+              <h1 class="project-showcase-heading">{{ __('Projects') }}</h1>
 
               @foreach ($projects as $project)
                 @php($projectUrl = route('projects.show', ['locale' => app()->getLocale(), 'slug' => $project->slug]))
                 @if ($loop->odd)
-              <div class="project-inner-page-box">
-                <div class="thumb fix">
+              <div class="project-inner-page-box project-showcase-card">
+                <div class="thumb project-showcase-media fix">
                   <img
                     loading="lazy"
                     class="grow2"
@@ -19,15 +19,15 @@
                     alt="{{ $project->title }}"
                   />
                 </div>
-                <div class="content">
-                  <span>{{ $project->category }}</span>
-                  <h2>
+                <div class="content project-showcase-copy">
+                  <span class="project-showcase-kicker">{{ $project->category }}</span>
+                  <h2 class="project-showcase-title">
                     <a href="{{ $projectUrl }}">{{ $project->title }}</a>
                   </h2>
-                  <p>
+                  <p class="project-showcase-excerpt">
                     {{ $project->excerpt }}
                   </p>
-                  <a href="{{ $projectUrl }}" class="arrow-icon">
+                  <a href="{{ $projectUrl }}" class="arrow-icon project-showcase-arrow">
                     <svg
                       width="32px"
                       height="32px"
@@ -55,16 +55,16 @@
                 </div>
               </div>
                 @else
-              <div class="project-inner-page-box">
-                <div class="content">
-                  <span>{{ $project->category }}</span>
-                  <h2>
+              <div class="project-inner-page-box project-showcase-card">
+                <div class="content project-showcase-copy">
+                  <span class="project-showcase-kicker">{{ $project->category }}</span>
+                  <h2 class="project-showcase-title">
                     <a href="{{ $projectUrl }}">{{ $project->title }}</a>
                   </h2>
-                  <p>
+                  <p class="project-showcase-excerpt">
                     {{ $project->excerpt }}
                   </p>
-                  <a href="{{ $projectUrl }}" class="arrow-icon">
+                  <a href="{{ $projectUrl }}" class="arrow-icon project-showcase-arrow">
                     <svg
                       width="32px"
                       height="32px"
@@ -90,7 +90,7 @@
                     </svg>
                   </a>
                 </div>
-                <div class="thumb fix style-2">
+                <div class="thumb project-showcase-media fix style-2">
                   <img
                     loading="lazy"
                     class="grow"

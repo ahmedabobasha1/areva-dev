@@ -2,15 +2,15 @@
 
 @section('content')
 <!-- News Section Start -->
-        <section class="news-grid-section1 fix">
+        <section class="news-grid-section1 blog-board fix">
           <div class="container">
-            <h1>{{ __('Media') }}</h1>
+            <h1 class="blog-board-heading">{{ __('Media') }}</h1>
             <div class="news-standard-wrapper">
               <div class="row">
                 <div class="col-lg-12">
                   @foreach ($posts as $post)
-                  <div class="news-standard-box-items">
-                    <div class="thumb">
+                  <div class="news-standard-box-items blog-card">
+                    <div class="thumb blog-card-media">
                       <img
                         loading="lazy"
                         loading="lazy"
@@ -18,13 +18,13 @@
                         alt="{{ $post->title }}"
                       />
                     </div>
-                    <div class="content">
-                      <h2>
+                    <div class="content blog-card-copy">
+                      <h2 class="blog-card-title">
                         <a href="{{ route('media.show', ['locale' => app()->getLocale(), 'slug' => $post->slug]) }}"
                           >{{ $post->title }}</a
                         >
                       </h2>
-                      <div class="client-info-area">
+                      <div class="client-info-area blog-card-meta">
                         <div class="client-info">
                           <div class="client-image">
                             <img

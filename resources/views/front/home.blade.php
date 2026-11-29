@@ -2,10 +2,50 @@
 
 @section('content')
 <!-- Hero Section Start -->
-        <section
-          class="hero-section-2 nm-hero-1-area hero-section1 hero-2 fix bg-cover"
-          style="background-image: url('{{ $page->getFirstMediaUrl('hero') ?: asset('assets/img/project/p1.webp') }}')"
-        >
+        @php
+          $heroImageExtensions = ['webp', 'jpg', 'jpeg', 'png', 'avif'];
+          $heroVideoExtensions = ['mp4', 'webm', 'mov', 'm4v'];
+          $heroStaticImage = collect(glob(public_path('images/*.{'.implode(',', $heroImageExtensions).'}'), GLOB_BRACE) ?: [])->first();
+          $heroStaticVideo = collect(glob(public_path('images/*.{'.implode(',', $heroVideoExtensions).'}'), GLOB_BRACE) ?: [])->first();
+
+          $heroSlideImage = $heroStaticImage
+            ? asset('images/'.basename($heroStaticImage))
+            : ($page->getFirstMediaUrl('hero') ?: asset('assets/img/project/p1.webp'));
+
+          $heroSlideVideo = $heroStaticVideo
+            ? asset('images/'.basename($heroStaticVideo))
+            : asset('images/hero.mp4');
+
+          $heroSlideVideoMime = $heroStaticVideo && str_ends_with(strtolower($heroStaticVideo), '.webm')
+            ? 'video/webm'
+            : 'video/mp4';
+        @endphp
+        <section class="hero-section-2 nm-hero-1-area hero-section1 hero-2 hero-swiper-section fix">
+          <div class="swiper hero-bg-swiper" aria-hidden="true">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <img
+                  class="hero-slide-media"
+                  src="{{ $heroSlideImage }}"
+                  alt="{{ strip_tags((string) ($page->hero_headline ?: config('app.name'))) }}"
+                />
+              </div>
+              <div class="swiper-slide">
+                <video
+                  class="hero-slide-media"
+                  autoplay
+                  muted
+                  loop
+                  playsinline
+                  preload="metadata"
+                  poster="{{ $heroSlideImage }}"
+                >
+                  <source src="{{ $heroSlideVideo }}" type="{{ $heroSlideVideoMime }}" />
+                </video>
+              </div>
+            </div>
+          </div>
+          <div class="hero-swiper-overlay" aria-hidden="true"></div>
           <div class="container">
             <div class="row g-4 align-items-center">
               <div class="col-xl-10">
@@ -21,6 +61,7 @@
               </div>
             </div>
           </div>
+          <div class="hero-swiper-pagination"></div>
         </section>
 
         <!-- Marquee Section Start -->
@@ -255,45 +296,21 @@
         <!-- Video Section Start -->
         <section class="video-banner-section">
           <div class="video-image1 tt-clipper-bg">
-            <img
-              loading="lazy"
-              data-speed=".8"
-              src="{{ $page->getFirstMediaUrl('video') ?: asset('assets/img/project/p1.jpg') }}"
-              alt="img"
-            />
-            <h2 class="reels-title">{{ $page->video_title }}</h2>
-            <a
-              href="{{ $page->video_url ?: 'https://www.youtube.com/watch?v=-sAOWhvheK8' }}"
-              class="video-btn ripple video-popup"
-              aria-label="Watch video reel on YouTube"
-              target="_blank"
-              rel="noopener noreferrer"
+            <video
+              class="reels-video"
+              muted
+              loop
+              playsinline
+              preload="none"
+              poster="{{ $heroSlideImage }}"
             >
-              <span class="visually-hidden">Watch video reel on YouTube</span>
-              <span class="icon" aria-hidden="true"
-                ><svg
-                  width="24px"
-                  height="24px"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  xmlns="http://www.w3.org/2000/svg"
-                  aria-hidden="true"
-                  focusable="false"
-                >
-                  <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
-                  <g
-                    id="SVGRepo_tracerCarrier"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  ></g>
-                  <g id="SVGRepo_iconCarrier">
-                    <path
-                      d="M21.4086 9.35258C23.5305 10.5065 23.5305 13.4935 21.4086 14.6474L8.59662 21.6145C6.53435 22.736 4 21.2763 4 18.9671L4 5.0329C4 2.72368 6.53435 1.26402 8.59661 2.38548L21.4086 9.35258Z"
-                      fill="#1C274C"
-                    ></path>
-                  </g></svg
-              ></span>
-            </a>
+              <source src="{{ asset('images/reels.mp4') }}" type="video/mp4" />
+            </video>
+            <h2 class="reels-title">{{ $page->video_title }}</h2>
+
+=       
+
+
           </div>
         </section>
 
@@ -370,14 +387,14 @@
         </section>
 
         <!-- Consultation Section Start -->
-        <section class="consult-section section-padding fix">
+        <section class="consult-section contact-studio section-padding fix">
           <div class="container">
-            <p class="consult-eyebrow wow fadeInUp" data-wow-delay=".1s">
+            <p class="consult-eyebrow contact-studio-eyebrow wow fadeInUp" data-wow-delay=".1s">
               {{ $page->consult_eyebrow }}
               <a href="{{ route('contact', app()->getLocale()) }}">{{ __('Let’s talk') }}</a>
             </p>
 
-            <div class="consult-panel wow fadeInUp" data-wow-delay=".2s">
+            <div class="consult-panel contact-studio-panel wow fadeInUp" data-wow-delay=".2s">
               <div class="consult-panel-tab" aria-hidden="true"></div>
               <div class="consult-panel-inner">
                 <div class="consult-panel-head">
@@ -390,7 +407,7 @@
                   </p>
                 </div>
 
-                <form action="{{ route('leads.store', app()->getLocale()) }}" method="POST" class="consult-form">
+                <form action="{{ route('leads.store', app()->getLocale()) }}" method="POST" class="consult-form contact-studio-form">
                   @csrf
                   <input type="hidden" name="source" value="home" />
                   <div class="consult-row">
@@ -437,7 +454,7 @@
                         placeholder="{{ __('Tell Us About Your Property Requirements') }}"
                       >{{ old('message') }}</textarea>
                     </div>
-                    <button type="submit" class="consult-submit">
+                    <button type="submit" class="consult-submit contact-studio-submit">
                       {{ __('Request Consultation') }}
                       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                         <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
