@@ -889,8 +889,30 @@
       const curve = "M0 502S175 272 500 272s500 230 500 230V0H0Z";
       const flat = "M0 2S175 1 500 1s500 1 500 1V0H0Z";
 
-      // Animate preloader text (if exists)
-      if ($(".preloader-text").length) {
+      // Animate preloader emblem, text, and progress bar out
+      if ($(".preloader-stage").length) {
+        tl.to(
+          ".preloader-emblem",
+          {
+            delay: 0.45,
+            scale: 1.18,
+            rotate: 45,
+            opacity: 0,
+            duration: 0.45,
+            ease: "power2.inOut",
+          },
+        ).to(
+          ".preloader-text, .preloader-bar",
+          {
+            y: -60,
+            opacity: 0,
+            duration: 0.4,
+            stagger: 0.06,
+            ease: "power2.out",
+          },
+          "-=0.35",
+        );
+      } else if ($(".preloader-text").length) {
         tl.to(".preloader-text", {
           delay: 0.3,
           y: -100,
