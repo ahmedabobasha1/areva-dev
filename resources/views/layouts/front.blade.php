@@ -19,7 +19,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,500&amp;display=swap"
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&amp;family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&amp;family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,500&amp;display=swap"
     />
 
     <!-- === PERFORMANCE: Preload LCP hero image === -->
@@ -83,11 +83,28 @@
   <body>
 
     <!-- Preloader Start -->
-    <div class="preloader">
-      <svg viewBox="0 0 1000 1000" preserveAspectRatio="none">
+    @php
+      $preloaderLabel = $siteSettings->preloader_text ?: config('app.name');
+    @endphp
+    <div class="preloader" aria-hidden="true">
+      <svg class="preloader-bg-svg" viewBox="0 0 1000 1000" preserveAspectRatio="none">
         <path id="svg" d="M0,1005S175,995,500,995s500,5,500,5V0H0Z"></path>
       </svg>
-      <h5 class="preloader-text">{{ $siteSettings->preloader_text ?: config('app.name') }}</h5>
+      <div class="preloader-stage">
+        <div class="preloader-emblem">
+          <span class="preloader-halo"></span>
+          <svg class="preloader-shape-svg" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle class="preloader-ring-outer" cx="60" cy="60" r="52" stroke="rgba(255,255,255,0.22)" stroke-width="1" stroke-dasharray="4 6" />
+            <circle class="preloader-ring-draw" cx="60" cy="60" r="44" stroke="#ffffff" stroke-width="1.25" />
+            <rect class="preloader-diamond-outer" x="28" y="28" width="64" height="64" transform="rotate(45 60 60)" stroke="rgba(255,255,255,0.75)" stroke-width="1.2" />
+            <rect class="preloader-diamond-inner" x="42" y="42" width="36" height="36" transform="rotate(45 60 60)" stroke="#ffffff" stroke-width="1.2" />
+            <path class="preloader-crosshair" d="M60 4V18M60 102V116M4 60H18M102 60H116" stroke="rgba(255,255,255,0.45)" stroke-width="1" stroke-linecap="round" />
+            <polygon class="preloader-core" points="60,48 72,60 60,72 48,60" fill="#ffffff" />
+          </svg>
+        </div>
+        <h5 class="preloader-text" data-text="{{ $preloaderLabel }}">{{ $preloaderLabel }}</h5>
+        <div class="preloader-bar"><span></span></div>
+      </div>
     </div>
 
     <!-- Back To Top Start -->
@@ -451,7 +468,7 @@
                           <li>
                             <a href="tel:{{ preg_replace('/\s+/', '', $siteSettings->phone ?? '') }}">
                               <svg
-                                fill="#B18C61"
+                                fill="#FFFFFF"
                                 width="18"
                                 height="18"
                                 viewBox="-12.26 0 55.078 55.078"
@@ -478,7 +495,7 @@
                               >
                                 <path
                                   d="M3 8L8.44992 11.6333C9.73295 12.4886 10.3745 12.9163 11.0678 13.0825C11.6806 13.2293 12.3194 13.2293 12.9322 13.0825C13.6255 12.9163 14.2671 12.4886 15.5501 11.6333L21 8M6.2 19H17.8C18.9201 19 19.4802 19 19.908 18.782C20.2843 18.5903 20.5903 18.2843 20.782 17.908C21 17.4802 21 16.9201 21 15.8V8.2C21 7.0799 21 6.51984 20.782 6.09202C20.5903 5.71569 20.2843 5.40973 19.908 5.21799C19.4802 5 18.9201 5 17.8 5H6.2C5.0799 5 4.51984 5 4.09202 5.21799C3.71569 5.40973 3.40973 5.71569 3.21799 6.09202C3 6.51984 3 7.07989 3 8.2V15.8C3 16.9201 3 17.4802 3.21799 17.908C3.40973 18.2843 3.71569 18.5903 4.09202 18.782C4.51984 19 5.07989 19 6.2 19Z"
-                                  stroke="#B18C61"
+                                  stroke="#FFFFFF"
                                   stroke-width="2"
                                   stroke-linecap="round"
                                   stroke-linejoin="round"
@@ -510,7 +527,7 @@
                                 fill-rule="evenodd"
                                 clip-rule="evenodd"
                                 d="M3.37892 10.2236L8 16L12.6211 10.2236C13.5137 9.10788 14 7.72154 14 6.29266V6C14 2.68629 11.3137 0 8 0C4.68629 0 2 2.68629 2 6V6.29266C2 7.72154 2.4863 9.10788 3.37892 10.2236ZM8 8C9.10457 8 10 7.10457 10 6C10 4.89543 9.10457 4 8 4C6.89543 4 6 4.89543 6 6C6 7.10457 6.89543 8 8 8Z"
-                                fill="#B18C61"
+                                fill="#FFFFFF"
                               ></path>
                             </svg>
                             {{ $siteSettings->office_1_title }}:
@@ -531,7 +548,7 @@
                                 fill-rule="evenodd"
                                 clip-rule="evenodd"
                                 d="M3.37892 10.2236L8 16L12.6211 10.2236C13.5137 9.10788 14 7.72154 14 6.29266V6C14 2.68629 11.3137 0 8 0C4.68629 0 2 2.68629 2 6V6.29266C2 7.72154 2.4863 9.10788 3.37892 10.2236ZM8 8C9.10457 8 10 7.10457 10 6C10 4.89543 9.10457 4 8 4C6.89543 4 6 4.89543 6 6C6 7.10457 6.89543 8 8 8Z"
-                                fill="#B18C61"
+                                fill="#FFFFFF"
                               ></path>
                             </svg>
                             {{ $siteSettings->office_2_title }}:

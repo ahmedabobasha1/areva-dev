@@ -23,6 +23,7 @@
         <section class="hero-section-2 nm-hero-1-area hero-section1 hero-2 hero-swiper-section fix">
           <div class="swiper hero-bg-swiper" aria-hidden="true">
             <div class="swiper-wrapper">
+              {{--
               <div class="swiper-slide">
                 <img
                   class="hero-slide-media"
@@ -30,6 +31,7 @@
                   alt="{{ strip_tags((string) ($page->hero_headline ?: config('app.name'))) }}"
                 />
               </div>
+              --}}
               <div class="swiper-slide">
                 <video
                   class="hero-slide-media"
@@ -233,7 +235,7 @@
                           >
                             <path
                               d="M11.0039 3.414L2.39691 12.021L0.98291 10.607L9.5889 2H2.00391V0H13.0039V11H11.0039V3.414Z"
-                              fill="black"
+                              fill="currentColor"
                             />
                           </svg>
                         </span>
@@ -250,6 +252,7 @@
         <!-- Project Section End -->
 
         <!-- Award Winning Section Start -->
+         {{--
         <section
           class="award-section section-padding fix section-bg approach-area"
         >
@@ -313,6 +316,7 @@
 
           </div>
         </section>
+        --}}
 
         <!-- News Section Start -->
         <section class="insights-section section-padding fix">
