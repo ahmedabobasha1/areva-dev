@@ -641,10 +641,10 @@ html[dir="rtl"] {
 .white-theme .news-details-area .single-news-post h4,
 .news-details-area .single-news-post .news-list .news-item .content h5,
 .news-details-area .single-news-post .news-list .news-item .content h6 {
-    color: var(--head-color);
+    color: #fff;
 }
 .white-theme .page-nav-wrap ul li .page-numbers:hover {
-    color: var(--head-color);
+    color: #fff;
 }
 .white-theme .section-title-area .array-button .array-next {
     border: 1.5px solid rgba(0, 0, 0, 0.2);
@@ -2576,7 +2576,7 @@ h5.preloader-text::after {
     line-height: 1;
 }
 .header-2.header-style-2 .main-menu ul li a:hover {
-    color: var(--theme) !important;
+    color: #fff !important;
     background-color: #000;
     border-radius: 30px;
 }
@@ -2592,15 +2592,15 @@ h5.preloader-text::after {
     line-height: 38px;
 }
 .header-2.header-style-2 .main-menu ul li .submenu li:hover > a {
-    color: var(--theme) !important;
+    color: #fff !important;
     margin-left: 10px;
 }
 .header-2.header-style-2 .main-menu ul li:hover > a {
-    color: var(--theme);
+    color: #fff;
     background-color: #000;
 }
 .header-2.header-style-2 .main-menu ul li:hover > a::after {
-    color: var(--theme);
+    color: #fff;
 }
 .header-2.header-style-2.header-4 .container-fluid {
     padding: 0 40px;
@@ -2653,7 +2653,6 @@ h5.preloader-text::after {
     max-width: 1720px;
 }
 .header-2 .header-right .theme-btn {
-    background-color: var(--theme);
     color: #fff;
 }
 @media (max-width: 991px) {
