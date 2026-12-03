@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="{{ $currentLocale ?? app()->getLocale() }}" dir="{{ $htmlDir ?? 'ltr' }}">
+<html class="dark-theme" lang="{{ $currentLocale ?? app()->getLocale() }}" dir="{{ $htmlDir ?? 'ltr' }}">
   <head>
 <meta name="csrf-token" content="{{ csrf_token() }}" />
 
@@ -304,8 +304,7 @@
     </header>
 
     <div class="quick-switch">
-      <!-- LIGHT OPTION (active by default) -->
-      <div class="quick-option light selected">
+      <div class="quick-option light">
         <span class="icon">
           <!-- Moon Icon -->
           <svg
@@ -324,8 +323,7 @@
         <span>Dark</span>
       </div>
 
-      <!-- DARK OPTION -->
-      <div class="quick-option dark">
+      <div class="quick-option dark selected">
         <span class="icon">
           <!-- Sun Icon -->
           <svg

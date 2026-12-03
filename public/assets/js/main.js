@@ -836,7 +836,7 @@
     }
 
     // ===============================
-    // THEME TOGGLE (Default Light Load)
+    // THEME TOGGLE (Default Dark Load)
     // ===============================
 
     // Set Theme Function
@@ -862,8 +862,8 @@
       setTheme(newTheme);
     });
 
-    // Restore saved theme on page load (default: white-theme)
-    var savedTheme = localStorage.getItem("areva-theme") || "white-theme";
+    // Restore saved theme on page load (default: dark-theme)
+    var savedTheme = localStorage.getItem("areva-theme") || "dark-theme";
     setTheme(savedTheme);
 
     // Save to localStorage whenever user toggles
